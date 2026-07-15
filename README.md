@@ -1,18 +1,21 @@
 ### Hi there 👋
 
-Hi there! I'm Gui. I'm a Full Stack Typescript Engineer from Lisbon, Portugal 🌞, currently working at PhantomBuster.
+I'm Gui — a Full Stack TypeScript Engineer from Lisbon, Portugal 🌞, currently working at PhantomBuster.
 
-When I'm not working, I am fully focused in raising my two kids. Besides being interested about programming and tech in general, I'm a home cook 👨‍🍳 I love cooking and baking and I considered changing careers more times than I'd like to admit.
-And since I can't avoid being a nerd on the subjects that interest me the most, I'm also a specialty coffee enthusiast and sourdough afficionado.
+When I'm not coding, I'm raising my two kids 👨‍👩‍👦‍👦 I'm also a home cook 👨‍🍳, specialty coffee enthusiast, and sourdough afficionado. I've considered changing careers to open a bakery more times than I'd like to admit.
 
-In any case, here's a little about what I've done in the past:
+**What I do:**
 
-- 🎨 Developed and maintained several frontend web apps, from Angular to Next.js and React
-- 🕸️ Worked on GraphQL APIs using Apollo Server and Nexusjs, as well as REST APIs using NestJS, Express, Koa and other libraries
-- 📦 Designed and maintained databases using different technologies, ranging from SQL, no-SQL and graph databases
-- 👨‍👩‍👦‍👦 Led teams, conducted code reviews and coached junior engineers
+- 🎨 Build and maintain frontend apps with React, Next.js, and TypeScript
+- 🕸️ Design APIs with GraphQL (Apollo, Nexus) and REST (NestJS, Express)
+- 📦 Work across SQL, NoSQL, and graph databases
+- 👨‍🏫 Mentor engineers, lead code reviews, and improve team processes
 
-If you have any questions, send me a message!
+**How I work:**
+
+I've driven product quality by catching silent production regressions, flagging compliance gaps before shipping, and improving QA and code review workflows. I regularly present technical work at company All-Hands and collaborate across teams to unblock shared dependencies and ship cross-surface features.
+
+If you have questions, send me a message!
 
 PS: Check out my [dotfiles](https://github.com/guivazcabral/dotfiles) if that's your thing.
 
