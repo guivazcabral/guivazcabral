@@ -1,8 +1,6 @@
 ### Hi there 👋
 
-I'm Gui — a Full Stack TypeScript Engineer from Lisbon, Portugal 🌞, currently working at PhantomBuster.
-
-When I'm not coding, I'm raising my two kids 👨‍👩‍👦‍👦 I'm also a home cook 👨‍🍳, specialty coffee enthusiast, and sourdough afficionado. I've considered changing careers to open a bakery more times than I'd like to admit.
+I'm Gui — a Full Stack TypeScript Engineer from Lisbon, Portugal 🌞, currently working at PhantomBuster. I am also a father of two, a home cook and specialty coffee enthusiast.
 
 **What I do:**
 
