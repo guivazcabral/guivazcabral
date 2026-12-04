@@ -14,7 +14,7 @@ These days I mostly direct AI agents instead of typing code by hand. I wrote abo
 **Latest posts:**
 
 <!-- BLOG-POST-LIST:START -->
-- [I don't type code anymore](https://www.guilhermecabral.net/blog/i-dont-type-code-anymore/)
+- [I don&#39;t type code anymore](https://www.guilhermecabral.net/blog/i-dont-type-code-anymore/)
 - [Just let me order a bagel!](https://www.guilhermecabral.net/blog/just-let-me-order-a-bagel/)
 - [Putting daycare on my home dashboard](https://www.guilhermecabral.net/blog/putting-daycare-on-my-home-dashboard/)
 - [You still need Project Managers](https://www.guilhermecabral.net/blog/you-still-need-project-managers/)
