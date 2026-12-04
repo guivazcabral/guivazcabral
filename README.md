@@ -4,7 +4,7 @@ I'm Gui, a Staff Software Engineer from Lisbon, Portugal 🌞. I work at [The Ph
 
 **What I do:**
 
-- 🎨 Build frontend apps with React, Next.js and TypeScript
+- 🧰 Build web products across the stack with TypeScript, from Next.js apps to Node.js services on AWS
 - 🤖 Ship LLM-agent features end to end, from chat UX to the APIs behind it
 - 🏗️ Lead cross-team projects, like Tealde's billing (payments, plans and credit top-ups) and managing lead scoring models from the chat
 - 👨‍🏫 Mentor engineers, review a lot of code, tighten team processes and focus on developer experience
