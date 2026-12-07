@@ -14,10 +14,10 @@ These days I mostly direct AI agents instead of typing code by hand. I wrote abo
 **Latest posts:**
 
 <!-- BLOG-POST-LIST:START -->
+- [My agents have a coordinator](https://www.guilhermecabral.net/blog/my-agents-have-a-coordinator/)
 - [I don&#39;t type code anymore](https://www.guilhermecabral.net/blog/i-dont-type-code-anymore/)
 - [Just let me order a bagel!](https://www.guilhermecabral.net/blog/just-let-me-order-a-bagel/)
 - [Putting daycare on my home dashboard](https://www.guilhermecabral.net/blog/putting-daycare-on-my-home-dashboard/)
-- [You still need Project Managers](https://www.guilhermecabral.net/blog/you-still-need-project-managers/)
 <!-- BLOG-POST-LIST:END -->
 
 More about me and my writing at [guilhermecabral.net](https://guilhermecabral.net).
