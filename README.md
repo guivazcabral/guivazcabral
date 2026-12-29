@@ -14,10 +14,10 @@ These days I mostly direct AI agents instead of typing code by hand. I wrote abo
 **Latest posts:**
 
 <!-- BLOG-POST-LIST:START -->
+- [I redesigned this site by saying no](https://www.guilhermecabral.net/blog/i-redesigned-this-site-by-saying-no/)
 - [Retros are for every team](https://www.guilhermecabral.net/blog/retros-are-for-every-team/)
 - [The park isn&#39;t a bubble](https://www.guilhermecabral.net/blog/the-park-isnt-a-bubble/)
 - [My agents have a coordinator](https://www.guilhermecabral.net/blog/my-agents-have-a-coordinator/)
-- [I don&#39;t type code anymore](https://www.guilhermecabral.net/blog/i-dont-type-code-anymore/)
 <!-- BLOG-POST-LIST:END -->
 
 More about me and my writing at [guilhermecabral.net](https://guilhermecabral.net).
